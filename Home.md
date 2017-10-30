@@ -1,0 +1,1 @@
+See https://github.com/marvinroger/homie-esp8266/issues/415 for origination.
